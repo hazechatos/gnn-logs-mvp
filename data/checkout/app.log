@@ -1,0 +1,20 @@
+2025-10-20 00:40:00,123 INFO start request method=POST path=/pay
+2025-10-20 00:40:01,777 WARN upstream payments error=deadline_exceeded ms=512
+2025-10-20 00:40:05,002 INFO cart items=3 total=49.90
+2025-10-20 00:40:10,651 ERROR payments returned 500 for /charge
+2025-10-20 00:40:15,004 INFO start request method=POST path=/refund
+2025-10-20 00:40:20,204 ERROR payments returned 500 for /charge
+2025-10-20 00:40:25,998 INFO inventory check sku=SKU-9F8E7D available=true
+2025-10-20 00:40:30,200 WARN retrying payments in 100ms
+2025-10-20 00:40:35,400 ERROR payments returned 500 for /charge
+2025-10-20 00:40:40,600 INFO order=7a-12-ff submitted
+2025-10-20 00:40:45,900 INFO GET /health 200
+2025-10-20 00:40:50,250 ERROR payments returned 500 for /charge
+2025-10-20 00:40:55,300 INFO latency_p95_ms=820
+2025-10-20 00:41:00,000 INFO GET /metrics 200
+2025-10-20 00:41:05,100 WARN upstream identity slow=420ms
+2025-10-20 00:41:10,500 INFO start request method=POST path=/pay
+2025-10-20 00:41:15,700 ERROR payments returned 500 for /charge
+2025-10-20 00:41:20,800 INFO GET /health 200
+2025-10-20 00:41:25,900 INFO start request method=POST path=/pay
+2025-10-20 00:41:30,999 ERROR payments returned 500 for /charge

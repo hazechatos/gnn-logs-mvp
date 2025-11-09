@@ -1,0 +1,20 @@
+2025-10-20T00:40:01.100Z User john.doe@example.com failed login from 10.1.2.3
+2025-10-20T00:40:03.220Z User jane@acme.io failed login from 10.2.3.4
+2025-10-20T00:40:05.330Z JWT expired for user id=42
+2025-10-20T00:40:06.440Z Password reset requested for user alice@example.org
+2025-10-20T00:40:08.550Z mfa challenge delivered to +1-555-123-9876
+2025-10-20T00:40:10.660Z WARN oauth provider timeout after 2000ms
+2025-10-20T00:40:12.770Z User bob@example.com failed login from 10.4.5.6
+2025-10-20T00:40:14.880Z INFO GET /health 200
+2025-10-20T00:40:16.990Z Secret leaked? token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.xxx
+2025-10-20T00:40:19.100Z RateLimit triggered ip=10.9.9.9
+2025-10-20T00:40:21.210Z User charlie@example.net failed login from 10.8.7.6
+2025-10-20T00:40:23.320Z INFO GET /metrics 200
+2025-10-20T00:40:25.430Z WARN oauth provider timeout after 2000ms
+2025-10-20T00:40:27.540Z User admin@example.com login success from 10.3.3.3
+2025-10-20T00:40:29.650Z Password reset completed for user alice@example.org
+2025-10-20T00:40:31.760Z INFO GET /health 200
+2025-10-20T00:40:33.870Z WARN ldap connection pool exhausted
+2025-10-20T00:40:35.980Z User jane@acme.io failed login from 10.2.3.4
+2025-10-20T00:40:38.090Z mfa verification failed for user john.doe@example.com
+2025-10-20T00:40:40.200Z WARN oauth provider timeout after 2000ms

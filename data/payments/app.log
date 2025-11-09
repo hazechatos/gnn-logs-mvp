@@ -1,0 +1,20 @@
+2025-10-20T00:40:01Z RPC error deadline exceeded after 512ms for /charge
+2025-10-20T00:40:03Z RPC error deadline exceeded after 1024ms for /refund
+2025-10-20T00:40:08Z POST /charge 500 upstream=checkout latency=821ms
+2025-10-20T00:40:12Z GET /health 200 latency=4ms
+2025-10-20T00:40:17Z DB timeout after 3000ms query=InsertTxn
+2025-10-20T00:40:21Z NullPointer at PaymentService:184 order=9f8e7d
+2025-10-20T00:40:26Z RPC error deadline exceeded after 2048ms for /charge
+2025-10-20T00:40:31Z POST /charge 500 upstream=checkout latency=932ms
+2025-10-20T00:40:34Z RateLimit triggered user_id=42
+2025-10-20T00:40:39Z RPC error deadline exceeded after 4096ms for /charge
+2025-10-20T00:40:42Z GET /invoice/12345 200 latency=47ms
+2025-10-20T00:40:47Z Service call checkout /pay start trace=2d7c6e7a-9d41-4b05-8df1-1a2b3c4d5e6f
+2025-10-20T00:40:52Z Service call checkout /pay finish status=500
+2025-10-20T00:40:59Z WARN slow dependency payments→vault latency=1200ms
+2025-10-20T00:41:03Z RPC error deadline exceeded after 1024ms for /refund
+2025-10-20T00:41:07Z GET /metrics 200 latency=6ms
+2025-10-20T00:41:12Z RPC error deadline exceeded after 1024ms for /charge
+2025-10-20T00:41:17Z NullPointer at PaymentService:201 order=ab12cd
+2025-10-20T00:41:22Z POST /charge 500 upstream=checkout latency=1040ms
+2025-10-20T00:41:29Z DB timeout after 3000ms query=InsertTxn

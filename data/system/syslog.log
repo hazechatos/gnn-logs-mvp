@@ -1,0 +1,20 @@
+Nov 20 00:40:01 ip-10-0-1-23 kernel: CPU0: Core temperature above threshold, cpu clock throttled
+Nov 20 00:40:04 ip-10-0-1-23 kubelet[1234]: Started container payments-5d9c8
+Nov 20 00:40:07 ip-10-0-1-23 kubelet[1234]: Liveness probe failed: payments
+Nov 20 00:40:10 ip-10-0-1-23 kubelet[1234]: Liveness probe succeeded: payments
+Nov 20 00:40:13 ip-10-0-1-23 dockerd[5678]: Pulling image registry.local/checkout:latest
+Nov 20 00:40:16 ip-10-0-1-23 dockerd[5678]: Started container checkout-7c2b1
+Nov 20 00:40:19 ip-10-0-1-23 kernel: eth0: link up
+Nov 20 00:40:22 ip-10-0-1-23 systemd[1]: Started periodic logrotate.
+Nov 20 00:40:25 ip-10-0-1-23 audit[2233]: ANOM_ABEND auid=1000 uid=0 gid=0
+Nov 20 00:40:28 ip-10-0-1-23 kernel: CPU0: Package temperature above threshold, cpu clock throttled
+Nov 20 00:40:31 ip-10-0-1-23 systemd[1]: Stopping kubelet...
+Nov 20 00:40:34 ip-10-0-1-23 systemd[1]: Started kubelet.
+Nov 20 00:40:37 ip-10-0-1-23 kubelet[1234]: Started container identity-8fa1e
+Nov 20 00:40:40 ip-10-0-1-23 kernel: eth0: link down
+Nov 20 00:40:43 ip-10-0-1-23 kernel: eth0: link up
+Nov 20 00:40:46 ip-10-0-1-23 dockerd[5678]: Stopping container payments-5d9c8
+Nov 20 00:40:49 ip-10-0-1-23 dockerd[5678]: Started container payments-5d9c8
+Nov 20 00:40:52 ip-10-0-1-23 kernel: audit: type=1100 msg=audit(1690000000.000:1): pid=1 uid=0
+Nov 20 00:40:55 ip-10-0-1-23 systemd[1]: Reached target Multi-User System.
+Nov 20 00:40:58 ip-10-0-1-23 kubelet[1234]: Started container catalog-3b77d

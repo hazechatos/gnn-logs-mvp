@@ -1,0 +1,8 @@
+{"ts":"2025-10-20T00:40:00Z","service":"payments","message":"RPC error deadline exceeded after 512ms for /charge"}
+{"ts":"2025-10-20T00:40:05Z","service":"checkout","message":"payments returned 500 for /charge"}
+{"ts":"2025-10-20T00:40:10Z","service":"identity","message":"User jane@acme.io failed login from 10.2.3.4"}
+{"ts":"2025-10-20T00:40:15Z","service":"catalog","message":"GET /products/42 took 183ms"}
+{"ts":"2025-10-20T00:40:20Z","service":"payments","message":"DB timeout after 3000ms query=InsertTxn"}
+{"ts":"2025-10-20T00:40:25Z","service":"checkout","message":"retrying payments in 100ms"}
+{"ts":"2025-10-20T00:40:30Z","service":"identity","message":"oauth provider timeout after 2000ms"}
+{"ts":"2025-10-20T00:40:35Z","service":"catalog","message":"Cache miss for key 0011aabbccdd"}
